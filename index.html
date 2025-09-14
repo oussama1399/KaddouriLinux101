@@ -1,0 +1,1741 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours Systèmes et Scripts - Kaddouri Oussama</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="header-icon">
+                    <div class="icon-circle">
+                        <span class="icon">�️</span>
+                    </div>
+                </div>
+                <div class="header-text">
+                    <h1 class="title">Cours sur les Systèmes et Scripts</h1>
+                    <p class="subtitle">Préparation au Concours de Réseau Informatique - Ministère de la Justice Marocaine</p>
+                    <p class="author">Présenté par <span class="author-name">Kaddouri Oussama</span></p>
+                </div>
+                <div class="header-decoration">
+                    <div class="floating-elements">
+                        <div class="floating-circle circle-1"></div>
+                        <div class="floating-circle circle-2"></div>
+                        <div class="floating-circle circle-3"></div>
+                    </div>
+                </div>
+                <div class="theme-switcher">
+                    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                        <span class="theme-icon">🌙</span>
+                        <span class="theme-text">Dark</span>
+                    </button>
+                </div>
+            </div>
+            <div class="header-stats">
+                <div class="stat-item">
+                    <div class="stat-number">11</div>
+                    <div class="stat-label">Modules</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">20</div>
+                    <div class="stat-label">Commandes</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Simulations</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4</div>
+                    <div class="stat-label">Exercices</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navigation">
+        <div class="container">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <span class="brand-icon">⚡</span>
+                    <span class="brand-text">Kaddouri Linux 101</span>
+                </div>
+                <div class="nav-toggle" id="nav-toggle" aria-label="Menu de navigation" aria-expanded="false" role="button" tabindex="0">
+                    <span class="bar" aria-hidden="true"></span>
+                    <span class="bar" aria-hidden="true"></span>
+                    <span class="bar" aria-hidden="true"></span>
+                </div>
+                <ul class="nav-list" id="nav-list">
+                    <li><a href="#linux-commands" class="nav-link"><span class="nav-icon">�️</span>Commandes Linux</a></li>
+                    <li><a href="#advanced-commands" class="nav-link"><span class="nav-icon">⚡</span>Commandes Avancées</a></li>
+                    <li><a href="#redirections" class="nav-link"><span class="nav-icon">�</span>Redirections & Tubes</a></li>
+                    <li><a href="#bash-scripts" class="nav-link"><span class="nav-icon">�</span>Scripts Bash</a></li>
+                    <li><a href="#windows-commands" class="nav-link"><span class="nav-icon">🪟</span>Commandes Windows</a></li>
+                    <li><a href="#windows-services" class="nav-link"><span class="nav-icon">🔧</span>Services Windows</a></li>
+                    <li><a href="#active-directory" class="nav-link"><span class="nav-icon">�</span>Active Directory</a></li>
+                    <li><a href="#gpo" class="nav-link"><span class="nav-icon">⚙️</span>Group Policy Objects</a></li>
+                    <li><a href="#messaging" class="nav-link"><span class="nav-icon">�</span>Protocoles Messagerie</a></li>
+                    <li><a href="#exercises" class="nav-link"><span class="nav-icon">🎯</span>Exercices Pratiques</a></li>
+                    <li><a href="#simulations" class="nav-link"><span class="nav-icon">🚀</span>Simulations Interactives</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section id="linux-commands" class="section">
+            <div class="container">
+                <h2 class="section-title">1. Commandes Linux de base</h2>
+                <div class="command-grid">
+                    <div class="command-card" data-command="ls">
+                        <h3>ls - Liste le contenu</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ ls -la</div>
+                                <div class="output">drwxr-xr-x  2 user user 4096 Sep 14 10:00 .<br>drwxr-xr-x  3 user user 4096 Sep 14 09:45 ..<br>-rw-r--r--  1 user user  123 Sep 14 10:00 fichier.txt</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="cp">
+                        <h3>cp - Copie des fichiers</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ cp fichier.txt backup/</div>
+                                <div class="output">Fichier copié avec succès</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="mv">
+                        <h3>mv - Déplace ou renomme</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ mv ancien.txt nouveau.txt</div>
+                                <div class="output">Fichier renommé avec succès</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="rm">
+                        <h3>rm - Supprime des fichiers</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ rm fichier.txt</div>
+                                <div class="output">Fichier supprimé</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="pwd">
+                        <h3>pwd - Répertoire courant</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ pwd</div>
+                                <div class="output">/home/user/documents</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="cat">
+                        <h3>cat - Affiche le contenu</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ cat fichier.txt</div>
+                                <div class="output">Ceci est le contenu du fichier.</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="grep">
+                        <h3>grep - Recherche de motifs</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ grep "erreur" /var/log/syslog</div>
+                                <div class="output">Sep 14 10:15:32 server erreur: connexion échouée</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="advanced-commands" class="section">
+            <div class="container">
+                <h2 class="section-title">Commandes Linux Avancées</h2>
+                <p class="section-description">Découvrez des commandes plus avancées pour une utilisation professionnelle de Linux</p>
+                <div class="command-grid">
+                    <div class="command-card" data-command="mkdir">
+                        <h3>mkdir - Créer des répertoires</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ mkdir -p projets/web</div>
+                                <div class="output">Répertoires créés avec succès</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="chmod">
+                        <h3>chmod - Permissions</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ chmod +x script.sh</div>
+                                <div class="output">Permissions modifiées</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="ps">
+                        <h3>ps - Processus actifs</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ ps aux | head -5</div>
+                                <div class="output">USER       PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="top">
+                        <h3>top - Moniteur système</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ top</div>
+                                <div class="output">top - 10:30:45 up 2 days, 14:25,  1 user,  load average: 0.52, 0.58, 0.59</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="df">
+                        <h3>df - Espace disque</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ df -h</div>
+                                <div class="output">Filesystem      Size  Used Avail Use% Mounted on</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="du">
+                        <h3>du - Utilisation disque</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ du -sh *</div>
+                                <div class="output">4.2M	documents</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="find">
+                        <h3>find - Recherche avancée</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ find . -name "*.pdf" -type f</div>
+                                <div class="output">./documents/rapport.pdf</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="tar">
+                        <h3>tar - Archives</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ tar -czf backup.tar.gz /home</div>
+                                <div class="output">Archive créée avec succès</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="ssh">
+                        <h3>ssh - Connexion sécurisée</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ ssh user@192.168.1.100</div>
+                                <div class="output">Connexion établie</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="wget">
+                        <h3>wget - Téléchargements</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ wget https://example.com/file.zip</div>
+                                <div class="output">Téléchargement terminé</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="command-card" data-command="systemctl">
+                        <h3>systemctl - Services</h3>
+                        <div class="terminal">
+                            <div class="terminal-header">Terminal</div>
+                            <div class="terminal-body">
+                                <div class="command-line">$ systemctl status apache2</div>
+                                <div class="output">● apache2.service - The Apache HTTP Server</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="redirections" class="section">
+            <div class="container">
+                <h2 class="section-title">2. Redirections et Tubes Linux</h2>
+                <div class="redirection-demo">
+                    <div class="pipe-animation">
+                        <div class="command-box">ls -l</div>
+                        <div class="pipe">|</div>
+                        <div class="command-box">grep ".txt"</div>
+                        <div class="pipe">|</div>
+                        <div class="command-box">wc -l</div>
+                        <div class="result-box">Résultat: 5 fichiers</div>
+                    </div>
+                </div>
+                <div class="redirection-examples">
+                    <div class="example">
+                        <h3>Redirection sortie ></h3>
+                        <div class="code">ls -l > liste_fichiers.txt</div>
+                    </div>
+                    <div class="example">
+                        <h3>Redirection ajout >></h3>
+                        <div class="code">echo "Nouvelle ligne" >> journal.log</div>
+                    </div>
+                    <div class="example">
+                        <h3>Redirection erreurs 2></h3>
+                        <div class="code">commande 2> erreurs.txt</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="bash-scripts" class="section">
+            <div class="container">
+                <h2 class="section-title">3. Scripts Bash et Boucles</h2>
+                <div class="script-demo">
+                    <div class="script-editor">
+                        <div class="editor-header">script.sh</div>
+                        <div class="editor-body">
+                            <pre><code>#!/bin/bash
+# Script de sauvegarde
+for i in {1..5}
+do
+    echo "Sauvegarde $i"
+    cp fichier.txt backup/fichier_$i.txt
+    sleep 1
+done
+echo "Sauvegarde terminée"</code></pre>
+                        </div>
+                    </div>
+                    <div class="script-output">
+                        <div class="output-header">Sortie du script</div>
+                        <div class="output-body">
+                            <div class="output-line">Sauvegarde 1</div>
+                            <div class="output-line">Sauvegarde 2</div>
+                            <div class="output-line">Sauvegarde 3</div>
+                            <div class="output-line">Sauvegarde 4</div>
+                            <div class="output-line">Sauvegarde 5</div>
+                            <div class="output-line">Sauvegarde terminée</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="windows-commands" class="section">
+            <div class="container">
+                <h2 class="section-title">4. Commandes Windows d'administration</h2>
+                <div class="windows-commands-grid">
+                    <div class="windows-card">
+                        <h3>ipconfig - Configuration réseau</h3>
+                        <div class="windows-terminal">
+                            <div class="windows-header">Invite de commandes Windows</div>
+                            <div class="windows-body">
+                                <div class="command-line">C:\> ipconfig /all</div>
+                                <div class="output">
+                                    Carte Ethernet Ethernet :<br>
+                                    Adresse IPv4. . . . . . . . . . . . . : 192.168.1.100<br>
+                                    Masque de sous-réseau. . . . . . . . : 255.255.255.0<br>
+                                    Passerelle par défaut. . . . . . . . : 192.168.1.1<br>
+                                    Serveur DNS. . . . . . . . . . . . . : 8.8.8.8
+                                </div>
+                            </div>
+                        </div>
+                        <div class="command-options">
+                            <button class="option-btn" data-cmd="/all">/all</button>
+                            <button class="option-btn" data-cmd="/release">/release</button>
+                            <button class="option-btn" data-cmd="/renew">/renew</button>
+                            <button class="option-btn" data-cmd="/flushdns">/flushdns</button>
+                        </div>
+                    </div>
+
+                    <div class="windows-card">
+                        <h3>nslookup - Diagnostic DNS</h3>
+                        <div class="windows-terminal">
+                            <div class="windows-header">Invite de commandes Windows</div>
+                            <div class="windows-body">
+                                <div class="command-line">C:\> nslookup google.com</div>
+                                <div class="output">
+                                    Serveur : dns.google<br>
+                                    Address: 8.8.8.8<br><br>
+                                    Réponse ne faisant pas autorité :<br>
+                                    Nom : google.com<br>
+                                    Addresses: 2607:f8b0:4005:807::200e<br>
+                                      142.250.190.78
+                                </div>
+                            </div>
+                        </div>
+                        <div class="command-options">
+                            <button class="option-btn" data-cmd="google.com">google.com</button>
+                            <button class="option-btn" data-cmd="-type=MX">MX Record</button>
+                            <button class="option-btn" data-cmd="server=8.8.8.8">Serveur personnalisé</button>
+                        </div>
+                    </div>
+
+                    <div class="windows-card">
+                        <h3>gpedit.msc - Éditeur de stratégie</h3>
+                        <div class="gpo-diagram">
+                            <div class="gpo-tree">
+                                <div class="gpo-node root">Stratégie de groupe</div>
+                                <div class="gpo-node">Configuration ordinateur</div>
+                                <div class="gpo-node">Configuration utilisateur</div>
+                                <div class="gpo-node leaf">Paramètres Windows</div>
+                                <div class="gpo-node leaf">Paramètres de sécurité</div>
+                            </div>
+                        </div>
+                        <div class="gpo-actions">
+                            <button class="gpo-btn">Créer GPO</button>
+                            <button class="gpo-btn">Lier à l'OU</button>
+                            <button class="gpo-btn">Modifier paramètres</button>
+                        </div>
+                    </div>
+
+                    <div class="windows-card">
+                        <h3>shutdown - Arrêt du système</h3>
+                        <div class="shutdown-demo">
+                            <div class="shutdown-timer">
+                                <div class="timer-circle">
+                                    <span class="timer-text">60</span>
+                                </div>
+                                <div class="shutdown-message">Arrêt du système dans 60 secondes...</div>
+                            </div>
+                        </div>
+                        <div class="command-options">
+                            <button class="option-btn" data-cmd="/s">/s Arrêt</button>
+                            <button class="option-btn" data-cmd="/r">/r Redémarrage</button>
+                            <button class="option-btn" data-cmd="/f">/f Forcer</button>
+                            <button class="option-btn" data-cmd="/a">/a Annuler</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="windows-services" class="section">
+            <div class="container">
+                <h2 class="section-title">5. Services Windows (WSUS, WDS)</h2>
+
+                <!-- WSUS Section -->
+                <div class="service-section">
+                    <h3>Windows Server Update Services (WSUS)</h3>
+                    <div class="wsus-diagram">
+                        <div class="server-network">
+                            <div class="wsus-server">
+                                <div class="server-icon">🖥️</div>
+                                <div class="server-label">Serveur WSUS</div>
+                            </div>
+                            <div class="network-lines">
+                                <div class="network-line"></div>
+                                <div class="network-line"></div>
+                                <div class="network-line"></div>
+                            </div>
+                            <div class="client-computers">
+                                <div class="client-computer">
+                                    <div class="client-icon">💻</div>
+                                    <div class="client-label">Client 1</div>
+                                </div>
+                                <div class="client-computer">
+                                    <div class="client-icon">💻</div>
+                                    <div class="client-label">Client 2</div>
+                                </div>
+                                <div class="client-computer">
+                                    <div class="client-icon">💻</div>
+                                    <div class="client-label">Client 3</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="wsus-features">
+                        <div class="feature-card">
+                            <h4>✅ Gestion centralisée</h4>
+                            <p>Contrôle des mises à jour depuis un serveur central</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>✅ Approbation sélective</h4>
+                            <p>Choix des mises à jour à déployer</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>✅ Planification</h4>
+                            <p>Déploiement programmé des correctifs</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>✅ Rapports</h4>
+                            <p>Suivi de la conformité des clients</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- WDS Section -->
+                <div class="service-section">
+                    <h3>Windows Deployment Services (WDS)</h3>
+                    <div class="wds-diagram">
+                        <div class="wds-server">
+                            <div class="server-icon">🖥️</div>
+                            <div class="server-label">Serveur WDS</div>
+                            <div class="wds-components">
+                                <div class="component">Images de démarrage</div>
+                                <div class="component">Images d'installation</div>
+                                <div class="component">Service PXE</div>
+                            </div>
+                        </div>
+                        <div class="pxe-boot">
+                            <div class="pxe-icon">📡</div>
+                            <div class="pxe-label">Démarrage PXE</div>
+                        </div>
+                        <div class="new-computer">
+                            <div class="computer-icon">🖥️</div>
+                            <div class="computer-label">Nouvel ordinateur</div>
+                        </div>
+                    </div>
+
+                    <div class="wds-features">
+                        <div class="feature-card">
+                            <h4>🚀 Déploiement réseau</h4>
+                            <p>Installation sans support physique</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>⚡ PXE Boot</h4>
+                            <p>Démarrage automatique via réseau</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>📦 Gestion d'images</h4>
+                            <p>Stockage et déploiement d'images OS</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>🔄 Multicast</h4>
+                            <p>Déploiement simultané vers plusieurs clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="active-directory" class="section">
+            <div class="container">
+                <h2 class="section-title">6. Active Directory, LDAP et Kerberos</h2>
+
+                <!-- Active Directory -->
+                <div class="ad-section">
+                    <h3>Active Directory (AD)</h3>
+                    <div class="ad-diagram">
+                        <div class="ad-forest">
+                            <div class="domain-tree">
+                                <div class="domain root-domain">
+                                    <div class="domain-icon">🌳</div>
+                                    <div class="domain-name">example.com</div>
+                                </div>
+                                <div class="sub-domains">
+                                    <div class="domain sub-domain">
+                                        <div class="domain-icon">🏢</div>
+                                        <div class="domain-name">it.example.com</div>
+                                    </div>
+                                    <div class="domain sub-domain">
+                                        <div class="domain-icon">🏢</div>
+                                        <div class="domain-name">hr.example.com</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ous">
+                                <div class="ou">
+                                    <div class="ou-icon">📁</div>
+                                    <div class="ou-name">Utilisateurs</div>
+                                    <div class="ou-users">
+                                        <div class="user">👤 Alice</div>
+                                        <div class="user">👤 Bob</div>
+                                        <div class="user">👤 Charlie</div>
+                                    </div>
+                                </div>
+                                <div class="ou">
+                                    <div class="ou-icon">📁</div>
+                                    <div class="ou-name">Ordinateurs</div>
+                                    <div class="ou-computers">
+                                        <div class="computer">💻 PC001</div>
+                                        <div class="computer">💻 PC002</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- LDAP -->
+                <div class="ldap-section">
+                    <h3>Lightweight Directory Access Protocol (LDAP)</h3>
+                    <div class="ldap-diagram">
+                        <div class="ldap-tree">
+                            <div class="ldap-node root">
+                                <div class="node-content">dc=example,dc=com</div>
+                            </div>
+                            <div class="ldap-branches">
+                                <div class="ldap-node branch">
+                                    <div class="node-content">ou=Users</div>
+                                    <div class="ldap-leaves">
+                                        <div class="ldap-node leaf">cn=Alice</div>
+                                        <div class="ldap-node leaf">cn=Bob</div>
+                                    </div>
+                                </div>
+                                <div class="ldap-node branch">
+                                    <div class="node-content">ou=Groups</div>
+                                    <div class="ldap-leaves">
+                                        <div class="ldap-node leaf">cn=Admins</div>
+                                        <div class="ldap-node leaf">cn=Users</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ldap-query">
+                        <div class="query-terminal">
+                            <div class="query-header">Requête LDAP</div>
+                            <div class="query-body">
+                                <div class="query-line">ldapsearch -x -H ldap://dc.example.com</div>
+                                <div class="query-line">-b "dc=example,dc=com" "(objectClass=user)"</div>
+                                <div class="query-result">
+                                    dn: cn=Alice,ou=Users,dc=example,dc=com<br>
+                                    objectClass: user<br>
+                                    cn: Alice<br>
+                                    sn: Dupont<br>
+                                    mail: alice@example.com
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kerberos -->
+                <div class="kerberos-section">
+                    <h3>Kerberos - Protocole d'authentification</h3>
+                    <div class="kerberos-diagram">
+                        <div class="kerberos-flow">
+                            <div class="kerberos-step">
+                                <div class="step-number">1</div>
+                                <div class="step-client">👤 Client</div>
+                                <div class="step-action">Demande TGT</div>
+                                <div class="step-arrow">→</div>
+                            </div>
+                            <div class="kerberos-step">
+                                <div class="step-number">2</div>
+                                <div class="step-server">🎯 KDC</div>
+                                <div class="step-action">Vérifie & envoie TGT</div>
+                                <div class="step-arrow">→</div>
+                            </div>
+                            <div class="kerberos-step">
+                                <div class="step-number">3</div>
+                                <div class="step-client">👤 Client</div>
+                                <div class="step-action">Demande ticket service</div>
+                                <div class="step-arrow">→</div>
+                            </div>
+                            <div class="kerberos-step">
+                                <div class="step-number">4</div>
+                                <div class="step-server">🎯 KDC</div>
+                                <div class="step-action">Envoie ticket service</div>
+                                <div class="step-arrow">→</div>
+                            </div>
+                            <div class="kerberos-step">
+                                <div class="step-number">5</div>
+                                <div class="step-client">👤 Client</div>
+                                <div class="step-action">Accède au service</div>
+                                <div class="step-arrow">→</div>
+                            </div>
+                            <div class="kerberos-step">
+                                <div class="step-number">6</div>
+                                <div class="step-server">🔒 Service</div>
+                                <div class="step-action">Accès autorisé</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="kerberos-features">
+                        <div class="kerberos-feature">
+                            <h4>🔐 Authentification mutuelle</h4>
+                            <p>Client et serveur s'authentifient mutuellement</p>
+                        </div>
+                        <div class="kerberos-feature">
+                            <h4>🎫 Single Sign-On</h4>
+                            <p>Authentification unique pour tous les services</p>
+                        </div>
+                        <div class="kerberos-feature">
+                            <h4>⏰ Tickets temporaires</h4>
+                            <p>Tickets avec durée de vie limitée</p>
+                        </div>
+                        <div class="kerberos-feature">
+                            <h4>🔒 Sécurité renforcée</h4>
+                            <p>Mots de passe jamais transmis en clair</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gpo" class="section">
+            <div class="container">
+                <h2 class="section-title">7. Group Policy Objects (GPO)</h2>
+
+                <div class="gpo-overview">
+                    <div class="gpo-definition">
+                        <h3>Qu'est-ce qu'une GPO ?</h3>
+                        <p>Collection virtuelle de paramètres qui permet de contrôler l'environnement des utilisateurs et ordinateurs dans un domaine Active Directory.</p>
+                    </div>
+
+                    <div class="gpo-structure">
+                        <div class="gpo-container">
+                            <div class="gpo-header">
+                                <div class="gpo-icon">📋</div>
+                                <div class="gpo-title">Objet de stratégie de groupe</div>
+                            </div>
+                            <div class="gpo-sections">
+                                <div class="gpo-section">
+                                    <h4>Configuration ordinateur</h4>
+                                    <div class="gpo-settings">
+                                        <div class="setting">🔒 Stratégies de sécurité</div>
+                                        <div class="setting">⚙️ Paramètres système</div>
+                                        <div class="setting">📦 Déploiement logiciel</div>
+                                    </div>
+                                </div>
+                                <div class="gpo-section">
+                                    <h4>Configuration utilisateur</h4>
+                                    <div class="gpo-settings">
+                                        <div class="setting">🎨 Environnement bureau</div>
+                                        <div class="setting">🌐 Paramètres réseau</div>
+                                        <div class="setting">📱 Redirections dossiers</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gpo-hierarchy">
+                    <h3>Hiérarchie d'application des GPO</h3>
+                    <div class="hierarchy-diagram">
+                        <div class="hierarchy-level local">
+                            <div class="level-number">1</div>
+                            <div class="level-name">Local</div>
+                            <div class="level-desc">Ordinateur local</div>
+                        </div>
+                        <div class="hierarchy-arrow">↓</div>
+                        <div class="hierarchy-level site">
+                            <div class="level-number">2</div>
+                            <div class="level-name">Site</div>
+                            <div class="level-desc">Site Active Directory</div>
+                        </div>
+                        <div class="hierarchy-arrow">↓</div>
+                        <div class="hierarchy-level domain">
+                            <div class="level-number">3</div>
+                            <div class="level-name">Domaine</div>
+                            <div class="level-desc">Domaine AD</div>
+                        </div>
+                        <div class="hierarchy-arrow">↓</div>
+                        <div class="hierarchy-level ou">
+                            <div class="level-number">4</div>
+                            <div class="level-name">UO</div>
+                            <div class="level-desc">Unité d'organisation</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gpo-examples">
+                    <h3>Exemples d'utilisation des GPO</h3>
+                    <div class="examples-grid">
+                        <div class="example-card">
+                            <h4>🔐 Stratégies de mot de passe</h4>
+                            <div class="example-terminal">
+                                <div class="example-code">
+                                    Configuration ordinateur →<br>
+                                    Stratégies → Paramètres Windows →<br>
+                                    Paramètres de sécurité →<br>
+                                    Stratégies de compte →<br>
+                                    Stratégie de mot de passe
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <h4>🚫 Restrictions d'accès</h4>
+                            <div class="example-terminal">
+                                <div class="example-code">
+                                    Configuration utilisateur →<br>
+                                    Stratégies → Paramètres Windows →<br>
+                                    Paramètres de sécurité →<br>
+                                    Stratégies locales →<br>
+                                    Attribution des droits utilisateur
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <h4>📂 Redirection de dossiers</h4>
+                            <div class="example-terminal">
+                                <div class="example-code">
+                                    Configuration utilisateur →<br>
+                                    Stratégies → Paramètres Windows →<br>
+                                    Redirection de dossiers
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="example-card">
+                            <h4>💿 Déploiement logiciel</h4>
+                            <div class="example-terminal">
+                                <div class="example-code">
+                                    Configuration ordinateur →<br>
+                                    Stratégies → Paramètres logiciels →<br>
+                                    Installation logicielle
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="gpo-management">
+                    <h3>Gestion des GPO</h3>
+                    <div class="management-tools">
+                        <div class="tool">
+                            <div class="tool-icon">🛠️</div>
+                            <div class="tool-name">Console GPM</div>
+                            <div class="tool-desc">Gestion des stratégies de groupe</div>
+                        </div>
+                        <div class="tool">
+                            <div class="tool-icon">📊</div>
+                            <div class="tool-name">Rapports</div>
+                            <div class="tool-desc">Suivi de l'application des GPO</div>
+                        </div>
+                        <div class="tool">
+                            <div class="tool-icon">🔗</div>
+                            <div class="tool-name">Liaison</div>
+                            <div class="tool-desc">Association GPO - Conteneur AD</div>
+                        </div>
+                        <div class="tool">
+                            <div class="tool-icon">🚫</div>
+                            <div class="tool-name">Blocage</div>
+                            <div class="tool-desc">Empêcher l'héritage</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="messaging" class="section">
+            <div class="container">
+                <h2 class="section-title">8. Protocoles de messagerie</h2>
+
+                <!-- POP3 -->
+                <div class="protocol-section">
+                    <h3>POP3 (Post Office Protocol v3)</h3>
+                    <div class="protocol-diagram">
+                        <div class="email-client">
+                            <div class="client-icon">📧</div>
+                            <div class="client-label">Client Email</div>
+                        </div>
+                        <div class="protocol-flow pop3-flow">
+                            <div class="flow-step">
+                                <div class="step-number">1</div>
+                                <div class="step-desc">Connexion POP3</div>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <div class="step-number">2</div>
+                                <div class="step-desc">Téléchargement messages</div>
+                            </div>
+                            <div class="flow-arrow">↓</div>
+                            <div class="flow-step">
+                                <div class="step-number">3</div>
+                                <div class="step-desc">Suppression serveur</div>
+                            </div>
+                        </div>
+                        <div class="email-server">
+                            <div class="server-icon">🖥️</div>
+                            <div class="server-label">Serveur POP3</div>
+                            <div class="server-storage">
+                                <div class="message">✉️ Message 1</div>
+                                <div class="message deleted">✉️ Message 2 (supprimé)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="protocol-features">
+                        <div class="feature-card">
+                            <h4>📥 Téléchargement local</h4>
+                            <p>Messages stockés sur l'appareil</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>🗑️ Suppression serveur</h4>
+                            <p>Messages supprimés après téléchargement</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>📱 Accès hors ligne</h4>
+                            <p>Lecture possible sans connexion</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>🔢 Un seul appareil</h4>
+                            <p>Généralement utilisé par un seul client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IMAP -->
+                <div class="protocol-section">
+                    <h3>IMAP (Internet Message Access Protocol)</h3>
+                    <div class="protocol-diagram">
+                        <div class="email-clients">
+                            <div class="email-client">
+                                <div class="client-icon">💻</div>
+                                <div class="client-label">Ordinateur</div>
+                            </div>
+                            <div class="email-client">
+                                <div class="client-icon">📱</div>
+                                <div class="client-label">Téléphone</div>
+                            </div>
+                            <div class="email-client">
+                                <div class="client-icon">📧</div>
+                                <div class="client-label">Tablette</div>
+                            </div>
+                        </div>
+                        <div class="protocol-flow imap-flow">
+                            <div class="flow-step">
+                                <div class="step-number">1</div>
+                                <div class="step-desc">Connexion IMAP</div>
+                            </div>
+                            <div class="flow-arrow">↔</div>
+                            <div class="flow-step">
+                                <div class="step-number">2</div>
+                                <div class="step-desc">Synchronisation</div>
+                            </div>
+                            <div class="flow-arrow">↔</div>
+                            <div class="flow-step">
+                                <div class="step-number">3</div>
+                                <div class="step-desc">Accès distant</div>
+                            </div>
+                        </div>
+                        <div class="email-server">
+                            <div class="server-icon">🖥️</div>
+                            <div class="server-label">Serveur IMAP</div>
+                            <div class="server-storage">
+                                <div class="message">✉️ Boîte de réception</div>
+                                <div class="message">📁 Dossiers synchronisés</div>
+                                <div class="message">🏷️ Étiquettes partagées</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="protocol-features">
+                        <div class="feature-card">
+                            <h4>☁️ Stockage serveur</h4>
+                            <p>Messages conservés sur le serveur</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>🔄 Synchronisation</h4>
+                            <p>Actions synchronisées entre appareils</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>📂 Gestion dossiers</h4>
+                            <p>Organisation avancée des messages</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>🌐 Accès multi-appareils</h4>
+                            <p>Utilisation sur plusieurs appareils</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SMTP -->
+                <div class="protocol-section">
+                    <h3>SMTP (Simple Mail Transfer Protocol)</h3>
+                    <div class="protocol-diagram">
+                        <div class="email-client">
+                            <div class="client-icon">📤</div>
+                            <div class="client-label">Client expéditeur</div>
+                        </div>
+                        <div class="protocol-flow smtp-flow">
+                            <div class="flow-step">
+                                <div class="step-number">1</div>
+                                <div class="step-desc">Connexion SMTP</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">2</div>
+                                <div class="step-desc">Envoi message</div>
+                            </div>
+                            <div class="flow-arrow">→</div>
+                            <div class="flow-step">
+                                <div class="step-number">3</div>
+                                <div class="step-desc">File d'attente</div>
+                            </div>
+                        </div>
+                        <div class="email-server smtp-server">
+                            <div class="server-icon">📬</div>
+                            <div class="server-label">Serveur SMTP</div>
+                            <div class="server-queue">
+                                <div class="message">📨 Envoi en cours</div>
+                                <div class="message">⏳ En file d'attente</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="protocol-features">
+                        <div class="feature-card">
+                            <h4>📤 Envoi de messages</h4>
+                            <p>Protocole d'expédition des emails</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>🔗 Routage inter-serveurs</h4>
+                            <div class="smtp-routing">
+                                <div class="route-step">Serveur A</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-step">Serveur B</div>
+                                <div class="route-arrow">→</div>
+                                <div class="route-step">Destinataire</div>
+                            </div>
+                        </div>
+                        <div class="feature-card">
+                            <h4>🔐 Authentification</h4>
+                            <p>SMTP-AUTH pour sécuriser l'envoi</p>
+                        </div>
+                        <div class="feature-card">
+                            <h4>📋 File d'attente</h4>
+                            <p>Gestion des messages en attente</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comparaison -->
+                <div class="protocols-comparison">
+                    <h3>Comparaison POP3 vs IMAP</h3>
+                    <div class="comparison-table">
+                        <div class="comparison-row">
+                            <div class="comparison-cell header">Fonctionnalité</div>
+                            <div class="comparison-cell header">POP3</div>
+                            <div class="comparison-cell header">IMAP</div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Stockage des messages</div>
+                            <div class="comparison-cell pop3">Local</div>
+                            <div class="comparison-cell imap">Serveur</div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Accès multi-appareils</div>
+                            <div class="comparison-cell pop3">❌</div>
+                            <div class="comparison-cell imap">✅</div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Synchronisation statuts</div>
+                            <div class="comparison-cell pop3">❌</div>
+                            <div class="comparison-cell imap">✅</div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Économie espace serveur</div>
+                            <div class="comparison-cell pop3">✅</div>
+                            <div class="comparison-cell imap">❌</div>
+                        </div>
+                        <div class="comparison-row">
+                            <div class="comparison-cell">Gestion dossiers</div>
+                            <div class="comparison-cell pop3">Limitée</div>
+                            <div class="comparison-cell imap">Avancée</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="exercises" class="section">
+            <div class="container">
+                <h2 class="section-title">Exercices Pratiques</h2>
+
+                <div class="exercise-section">
+                    <h3>Exercice 1: Commandes Linux et redirections</h3>
+                    <div class="exercise-content">
+                        <div class="exercise-statement">
+                            <h4>Énoncé:</h4>
+                            <p>Créez un script qui :</p>
+                            <ol>
+                                <li>List tous les fichiers du répertoire courant</li>
+                                <li>Filtre pour ne garder que les fichiers .txt</li>
+                                <li>Compte le nombre de lignes dans chaque fichier .txt</li>
+                                <li>Enregistre le résultat dans un fichier "resultats.txt"</li>
+                            </ol>
+                        </div>
+
+                        <div class="exercise-solution">
+                            <h4>Solution:</h4>
+                            <div class="solution-terminal">
+                                <div class="solution-header">script.sh</div>
+                                <div class="solution-body">
+                                    <pre><code>#!/bin/bash
+# Liste les fichiers .txt et compte les lignes
+ls *.txt | while read fichier; do
+    echo "Fichier: $fichier"
+    wc -l "$fichier"
+done > resultats.txt</code></pre>
+                                </div>
+                            </div>
+                            <div class="solution-output">
+                                <div class="output-header">Sortie du script</div>
+                                <div class="output-body">
+                                    <div class="output-line">Fichier: document1.txt</div>
+                                    <div class="output-line">15 document1.txt</div>
+                                    <div class="output-line">Fichier: rapport.txt</div>
+                                    <div class="output-line">23 rapport.txt</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-concepts">
+                            <h4>Concepts utilisés:</h4>
+                            <div class="concepts-list">
+                                <span class="concept">ls</span>
+                                <span class="concept">while</span>
+                                <span class="concept">redirection ></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-section">
+                    <h3>Exercice 2: Scripts Bash avec boucles</h3>
+                    <div class="exercise-content">
+                        <div class="exercise-statement">
+                            <h4>Énoncé:</h4>
+                            <p>Écrivez un script qui exécute 10 fois la commande "ping google.com" et enregistre :</p>
+                            <ol>
+                                <li>Le numéro de l'itération</li>
+                                <li>La date et l'heure de l'exécution</li>
+                                <li>Le résultat du ping dans un fichier "ping_results.txt"</li>
+                            </ol>
+                        </div>
+
+                        <div class="exercise-solution">
+                            <h4>Solution:</h4>
+                            <div class="solution-terminal">
+                                <div class="solution-header">ping_script.sh</div>
+                                <div class="solution-body">
+                                    <pre><code>#!/bin/bash
+# Exécute 10 fois ping google.com
+for i in {1..10}
+do
+    echo "Exécution n°$i - $(date)" >> ping_results.txt
+    ping -c 1 google.com >> ping_results.txt
+    echo "-------------------" >> ping_results.txt
+    sleep 2
+done</code></pre>
+                                </div>
+                            </div>
+                            <div class="solution-output">
+                                <div class="output-header">Contenu de ping_results.txt</div>
+                                <div class="output-body">
+                                    <div class="output-line">Exécution n°1 - Wed Sep 14 15:30:22 UTC 2025</div>
+                                    <div class="output-line">PING google.com (142.250.190.78) 56(84) bytes of data.</div>
+                                    <div class="output-line">64 bytes from par21s18-in-f14.1e100.net (142.250.190.78): icmp_seq=1 ttl=118 time=15.2 ms</div>
+                                    <div class="output-line">-------------------</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-concepts">
+                            <h4>Concepts utilisés:</h4>
+                            <div class="concepts-list">
+                                <span class="concept">boucle for</span>
+                                <span class="concept">redirection >></span>
+                                <span class="concept">commande date</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-section">
+                    <h3>Exercice 3: Commandes Windows</h3>
+                    <div class="exercise-content">
+                        <div class="exercise-statement">
+                            <h4>Énoncé:</h4>
+                            <p>Donnez les commandes Windows pour :</p>
+                            <ol>
+                                <li>Afficher la configuration réseau complète</li>
+                                <li>Vider le cache DNS</li>
+                                <li>Vérifier l'enregistrement MX du domaine "example.com"</li>
+                                <li>Redémarrer l'ordinateur dans 60 secondes</li>
+                            </ol>
+                        </div>
+
+                        <div class="exercise-solution">
+                            <h4>Solution:</h4>
+                            <div class="solution-commands">
+                                <div class="command-item">
+                                    <div class="command-number">1.</div>
+                                    <div class="command-text">ipconfig /all</div>
+                                    <div class="command-desc">Affiche la configuration réseau complète</div>
+                                </div>
+                                <div class="command-item">
+                                    <div class="command-number">2.</div>
+                                    <div class="command-text">ipconfig /flushdns</div>
+                                    <div class="command-desc">Vide le cache DNS</div>
+                                </div>
+                                <div class="command-item">
+                                    <div class="command-number">3.</div>
+                                    <div class="command-text">nslookup -type=MX example.com</div>
+                                    <div class="command-desc">Vérifie l'enregistrement MX</div>
+                                </div>
+                                <div class="command-item">
+                                    <div class="command-number">4.</div>
+                                    <div class="command-text">shutdown /r /t 60</div>
+                                    <div class="command-desc">Redémarrage dans 60 secondes</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-concepts">
+                            <h4>Concepts utilisés:</h4>
+                            <div class="concepts-list">
+                                <span class="concept">ipconfig</span>
+                                <span class="concept">nslookup</span>
+                                <span class="concept">shutdown</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-section">
+                    <h3>Exercice 4: Services Windows (WSUS/WDS)</h3>
+                    <div class="exercise-content">
+                        <div class="exercise-statement">
+                            <h4>Énoncé:</h4>
+                            <p>Décrivez la procédure pour :</p>
+                            <ol>
+                                <li>Configurer un groupe d'ordinateurs "Pilotes" dans WSUS</li>
+                                <li>Approuver sélectivement les mises à jour critiques pour ce groupe</li>
+                                <li>Préparer une image WDS pour le déploiement de Windows 10</li>
+                            </ol>
+                        </div>
+
+                        <div class="exercise-solution">
+                            <h4>Solution:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <h5>1. Configuration du groupe WSUS:</h5>
+                                    <ul>
+                                        <li>Ouvrir la console WSUS</li>
+                                        <li>Créer un groupe "Pilotes"</li>
+                                        <li>Ajouter les ordinateurs cibles</li>
+                                        <li>Configurer une GPO pour cibler ce groupe</li>
+                                    </ul>
+                                </div>
+                                <div class="step">
+                                    <h5>2. Approbation des mises à jour:</h5>
+                                    <ul>
+                                        <li>Sélectionner "Mises à jour critiques"</li>
+                                        <li>Filtrer par statut "Non approuvé"</li>
+                                        <li>Approuver pour le groupe "Pilotes"</li>
+                                        <li>Vérifier la synchronisation</li>
+                                    </ul>
+                                </div>
+                                <div class="step">
+                                    <h5>3. Préparation de l'image WDS:</h5>
+                                    <ul>
+                                        <li>Ajouter l'image de démarrage</li>
+                                        <li>Ajouter l'image d'installation Windows 10</li>
+                                        <li>Créer une image de capture</li>
+                                        <li>Configurer les réponses d'installation</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-concepts">
+                            <h4>Concepts utilisés:</h4>
+                            <div class="concepts-list">
+                                <span class="concept">WSUS</span>
+                                <span class="concept">WDS</span>
+                                <span class="concept">Groupes d'ordinateurs</span>
+                                <span class="concept">Images de déploiement</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-section">
+                    <h3>Exercice 5: Active Directory et GPO</h3>
+                    <div class="exercise-content">
+                        <div class="exercise-statement">
+                            <h4>Énoncé:</h4>
+                            <p>Expliquez comment :</p>
+                            <ol>
+                                <li>Créer une OU "Techniciens" dans Active Directory</li>
+                                <li>Créer une GPO pour appliquer une stratégie de mot de passe complexe</li>
+                                <li>Lier cette GPO à l'OU "Techniciens" uniquement</li>
+                            </ol>
+                        </div>
+
+                        <div class="exercise-solution">
+                            <h4>Solution:</h4>
+                            <div class="solution-steps">
+                                <div class="step">
+                                    <h5>1. Création de l'OU:</h5>
+                                    <ul>
+                                        <li>Ouvrir "Utilisateurs et ordinateurs Active Directory"</li>
+                                        <li>Faire clic droit sur le domaine → Nouveau → Unité d'organisation</li>
+                                        <li>Nommer "Techniciens"</li>
+                                    </ul>
+                                </div>
+                                <div class="step">
+                                    <h5>2. Création de la GPO:</h5>
+                                    <ul>
+                                        <li>Ouvrir "Gestion des stratégies de groupe"</li>
+                                        <li>Créer une nouvelle GPO</li>
+                                        <li>Configurer les stratégies de mot de passe dans Configuration ordinateur → Stratégies → Paramètres Windows → Paramètres de sécurité → Stratégies de compte → Stratégie de mot de passe</li>
+                                    </ul>
+                                </div>
+                                <div class="step">
+                                    <h5>3. Liaison de la GPO:</h5>
+                                    <ul>
+                                        <li>Faire clic droit sur l'OU "Techniciens"</li>
+                                        <li>Sélectionner "Lier un GPO existant"</li>
+                                        <li>Choisir la GPO créée</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-concepts">
+                            <h4>Concepts utilisés:</h4>
+                            <div class="concepts-list">
+                                <span class="concept">OU</span>
+                                <span class="concept">GPO</span>
+                                <span class="concept">Stratégies de sécurité</span>
+                                <span class="concept">Liaison GPO</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="exercise-section">
+                    <h3>Exercice 6: Protocoles de messagerie</h3>
+                    <div class="exercise-content">
+                        <div class="exercise-statement">
+                            <h4>Énoncé:</h4>
+                            <p>Un technicien doit configurer un client de messagerie. Donnez les paramètres pour :</p>
+                            <ol>
+                                <li>Configurer un compte IMAP pour la réception</li>
+                                <li>Configurer SMTP pour l'envoi avec authentification</li>
+                                <li>Expliquer pourquoi IMAP est préférable à POP3 pour un utilisateur multi-appareils</li>
+                            </ol>
+                        </div>
+
+                        <div class="exercise-solution">
+                            <h4>Solution:</h4>
+                            <div class="solution-config">
+                                <div class="config-section">
+                                    <h5>1. Configuration IMAP:</h5>
+                                    <div class="config-params">
+                                        <div class="param">Serveur IMAP: mail.domaine.com</div>
+                                        <div class="param">Port: 143 (993 pour IMAPS/SSL)</div>
+                                        <div class="param">Nom d'utilisateur: utilisateur@domaine.com</div>
+                                        <div class="param">Mot de passe: [mot de passe du compte]</div>
+                                    </div>
+                                </div>
+                                <div class="config-section">
+                                    <h5>2. Configuration SMTP:</h5>
+                                    <div class="config-params">
+                                        <div class="param">Serveur SMTP: smtp.domaine.com</div>
+                                        <div class="param">Port: 587 (465 pour SMTPS/SSL)</div>
+                                        <div class="param">Authentification: Requise</div>
+                                        <div class="param">Identifiants: Identiques à IMAP</div>
+                                    </div>
+                                </div>
+                                <div class="config-section">
+                                    <h5>3. Avantages IMAP vs POP3:</h5>
+                                    <ul>
+                                        <li>IMAP conserve les messages sur le serveur</li>
+                                        <li>Permet la synchronisation entre plusieurs appareils</li>
+                                        <li>Les actions effectuées sur un appareil sont répercutées sur les autres</li>
+                                        <li>Gestion avancée des dossiers et étiquettes</li>
+                                        <li>Accès aux messages depuis n'importe quel appareil connecté</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="exercise-concepts">
+                            <h4>Concepts utilisés:</h4>
+                            <div class="concepts-list">
+                                <span class="concept">IMAP</span>
+                                <span class="concept">SMTP</span>
+                                <span class="concept">Authentification</span>
+                                <span class="concept">Synchronisation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Simulations Interactives -->
+        <section id="simulations" class="section">
+            <div class="container">
+                <h2 class="section-title">Simulations Interactives</h2>
+                <p class="simulations-intro">Découvrez les concepts Linux à travers des simulations interactives. Cliquez sur chaque simulation pour l'explorer en détail.</p>
+
+                <div class="simulations-grid">
+                    <!-- Simulation Terminal Interactif -->
+                    <div class="simulation-card" data-simulation="terminal-simulator">
+                        <div class="simulation-header">
+                            <div class="simulation-icon">💻</div>
+                            <h3>Terminal Linux Interactif</h3>
+                        </div>
+                        <p>Simulateur de terminal complet avec historique des commandes, auto-complétion et visualisation des résultats.</p>
+                        <div class="simulation-preview">
+                            <div class="mini-terminal">
+                                <div class="mini-terminal-header">Terminal Simulator</div>
+                                <div class="mini-terminal-body">
+                                    <div class="mini-command">$ ls -la /home/user</div>
+                                    <div class="mini-output">total 28<br>drwxr-xr-x 2 user user 4096 Sep 14 10:00 Documents<br>drwxr-xr-x 2 user user 4096 Sep 14 09:45 Downloads</div>
+                                    <div class="mini-prompt">$ █</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="simulation-features">
+                            <span class="feature-tag">Auto-complétion</span>
+                            <span class="feature-tag">Historique</span>
+                            <span class="feature-tag">Visualisation</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulation Processus Système -->
+                    <div class="simulation-card" data-simulation="process-simulator">
+                        <div class="simulation-header">
+                            <div class="simulation-icon">⚙️</div>
+                            <h3>Gestion des Processus</h3>
+                        </div>
+                        <p>Visualisez la création, l'exécution et la terminaison des processus avec ps, top et kill.</p>
+                        <div class="simulation-preview">
+                            <div class="process-visualization">
+                                <div class="process-tree">
+                                    <div class="process-node root">init [1]</div>
+                                    <div class="process-branch">
+                                        <div class="process-node">bash [1234]</div>
+                                        <div class="process-children">
+                                            <div class="process-node active">ls [1235]</div>
+                                            <div class="process-node">ps [1236]</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="simulation-features">
+                            <span class="feature-tag">Arbre processus</span>
+                            <span class="feature-tag">États temps réel</span>
+                            <span class="feature-tag">Contrôle interactif</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulation Système de Fichiers -->
+                    <div class="simulation-card" data-simulation="filesystem-simulator">
+                        <div class="simulation-header">
+                            <div class="simulation-icon">📁</div>
+                            <h3>Système de Fichiers</h3>
+                        </div>
+                        <p>Explorez la structure des fichiers Linux avec des opérations de navigation, création et modification.</p>
+                        <div class="simulation-preview">
+                            <div class="filesystem-tree">
+                                <div class="fs-node root">/</div>
+                                <div class="fs-branch">
+                                    <div class="fs-node">home/</div>
+                                    <div class="fs-children">
+                                        <div class="fs-node">user/</div>
+                                        <div class="fs-children">
+                                            <div class="fs-node file">Documents/</div>
+                                            <div class="fs-node file">script.sh</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="simulation-features">
+                            <span class="feature-tag">Navigation</span>
+                            <span class="feature-tag">Permissions</span>
+                            <span class="feature-tag">Opérations CRUD</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulation Réseau -->
+                    <div class="simulation-card" data-simulation="network-simulator">
+                        <div class="simulation-header">
+                            <div class="simulation-icon">🌐</div>
+                            <h3>Configuration Réseau</h3>
+                        </div>
+                        <p>Simulez la configuration réseau avec ifconfig, ping, traceroute et la gestion des interfaces.</p>
+                        <div class="simulation-preview">
+                            <div class="network-diagram">
+                                <div class="network-device server">Serveur Web</div>
+                                <div class="network-connection">─── eth0: 192.168.1.100 ───</div>
+                                <div class="network-device router">Routeur</div>
+                                <div class="network-connection">─── Gateway: 192.168.1.1 ───</div>
+                                <div class="network-device internet">Internet</div>
+                            </div>
+                        </div>
+                        <div class="simulation-features">
+                            <span class="feature-tag">Interfaces</span>
+                            <span class="feature-tag">Routage</span>
+                            <span class="feature-tag">Connectivité</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulation Scripts Bash -->
+                    <div class="simulation-card" data-simulation="bash-script-simulator">
+                        <div class="simulation-header">
+                            <div class="simulation-icon">📜</div>
+                            <h3>Éditeur de Scripts Bash</h3>
+                        </div>
+                        <p>Écrivez, testez et déboguez des scripts Bash avec coloration syntaxique et exécution pas à pas.</p>
+                        <div class="simulation-preview">
+                            <div class="script-editor">
+                                <div class="script-line"><span class="script-keyword">#!/bin/bash</span></div>
+                                <div class="script-line"><span class="script-variable">echo</span> "Hello, $USER!"</div>
+                                <div class="script-line"><span class="script-keyword">for</span> file in *.txt; <span class="script-keyword">do</span></div>
+                                <div class="script-line">    <span class="script-variable">echo</span> "Processing $file"</div>
+                                <div class="script-line"><span class="script-keyword">done</span></div>
+                            </div>
+                        </div>
+                        <div class="simulation-features">
+                            <span class="feature-tag">Éditeur intégré</span>
+                            <span class="feature-tag">Débogage</span>
+                            <span class="feature-tag">Exécution pas à pas</span>
+                        </div>
+                    </div>
+
+                    <!-- Simulation Permissions -->
+                    <div class="simulation-card" data-simulation="permissions-simulator">
+                        <div class="simulation-header">
+                            <div class="simulation-icon">🔒</div>
+                            <h3>Gestion des Permissions</h3>
+                        </div>
+                        <p>Comprenez et manipulez les permissions Unix avec chmod, chown et les masques umask.</p>
+                        <div class="simulation-preview">
+                            <div class="permissions-display">
+                                <div class="permission-file">script.sh</div>
+                                <div class="permission-bits">
+                                    <div class="perm-owner">rwx</div>
+                                    <div class="perm-group">r-x</div>
+                                    <div class="perm-others">r-x</div>
+                                </div>
+                                <div class="permission-numeric">755</div>
+                            </div>
+                        </div>
+                        <div class="simulation-features">
+                            <span class="feature-tag">chmod</span>
+                            <span class="feature-tag">chown</span>
+                            <span class="feature-tag">umask</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Section Exercices Interactifs -->
+                <div class="interactive-exercises">
+                    <h3>Exercices Interactifs</h3>
+                    <p>Testez vos connaissances avec ces exercices pratiques :</p>
+
+                    <div class="exercise-grid">
+                        <div class="exercise-card" data-exercise="file-management">
+                            <h4>🏗️ Gestion des Fichiers</h4>
+                            <p>Créez une structure de répertoires et manipulez des fichiers</p>
+                            <div class="exercise-difficulty">
+                                <span class="difficulty beginner">Débutant</span>
+                            </div>
+                        </div>
+
+                        <div class="exercise-card" data-exercise="process-management">
+                            <h4>⚙️ Gestion des Processus</h4>
+                            <p>Gérez les processus en cours et surveillez le système</p>
+                            <div class="exercise-difficulty">
+                                <span class="difficulty intermediate">Intermédiaire</span>
+                            </div>
+                        </div>
+
+                        <div class="exercise-card" data-exercise="network-config">
+                            <h4>🌐 Configuration Réseau</h4>
+                            <p>Configurez les interfaces réseau et testez la connectivité</p>
+                            <div class="exercise-difficulty">
+                                <span class="difficulty advanced">Avancé</span>
+                            </div>
+                        </div>
+
+                        <div class="exercise-card" data-exercise="scripting-challenge">
+                            <h4>📜 Challenge Scripting</h4>
+                            <p>Écrivez un script Bash pour automatiser une tâche complexe</p>
+                            <div class="exercise-difficulty">
+                                <span class="difficulty expert">Expert</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Simulateur de Terminal Interactif -->
+        <section id="terminal-simulator-section" class="section">
+            <div class="container">
+                <h2 class="section-title">🖥️ Simulateur de Terminal Linux</h2>
+                <p class="section-description">Pratiquez les commandes Linux dans un environnement virtuel interactif avec auto-complétion et visualisation en temps réel.</p>
+
+                <div class="terminal-simulator-container">
+                    <div class="terminal-simulator-header">
+                        <div class="terminal-controls">
+                            <button class="terminal-btn terminal-btn-red" aria-label="Fermer"></button>
+                            <button class="terminal-btn terminal-btn-yellow" aria-label="Minimiser"></button>
+                            <button class="terminal-btn terminal-btn-green" aria-label="Agrandir"></button>
+                        </div>
+                        <div class="terminal-title">Terminal Linux - kaddouri@ubuntu:~$</div>
+                    </div>
+
+                    <div class="terminal-simulator-body" id="terminal-output">
+                        <div class="terminal-line welcome-line">
+                            <span class="terminal-text">Bienvenue dans le Simulateur de Terminal Linux !</span>
+                        </div>
+                        <div class="terminal-line welcome-line">
+                            <span class="terminal-text">Tapez 'help' pour voir les commandes disponibles ou 'clear' pour effacer l'écran.</span>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="terminal-prompt">kaddouri@ubuntu:~$</span>
+                            <span class="terminal-input" id="terminal-input" contenteditable="true" spellcheck="false"></span>
+                            <span class="terminal-cursor">█</span>
+                        </div>
+                    </div>
+
+                    <div class="terminal-simulator-footer">
+                        <div class="terminal-commands">
+                            <div class="command-suggestions" id="command-suggestions">
+                                <div class="suggestion-item" data-command="ls">ls - Lister les fichiers</div>
+                                <div class="suggestion-item" data-command="cd">cd - Changer de répertoire</div>
+                                <div class="suggestion-item" data-command="pwd">pwd - Afficher le répertoire actuel</div>
+                                <div class="suggestion-item" data-command="mkdir">mkdir - Créer un répertoire</div>
+                                <div class="suggestion-item" data-command="rm">rm - Supprimer des fichiers</div>
+                                <div class="suggestion-item" data-command="cp">cp - Copier des fichiers</div>
+                                <div class="suggestion-item" data-command="mv">mv - Déplacer des fichiers</div>
+                                <div class="suggestion-item" data-command="cat">cat - Afficher le contenu d'un fichier</div>
+                                <div class="suggestion-item" data-command="grep">grep - Rechercher du texte</div>
+                                <div class="suggestion-item" data-command="chmod">chmod - Changer les permissions</div>
+                            </div>
+                        </div>
+
+                        <div class="terminal-help">
+                            <button class="help-btn" id="terminal-help-btn">❓ Aide</button>
+                            <button class="clear-btn" id="terminal-clear-btn">🗑️ Effacer</button>
+                            <button class="history-btn" id="terminal-history-btn">📜 Historique</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fenêtre d'aide du terminal -->
+                <div class="terminal-help-modal" id="terminal-help-modal">
+                    <div class="help-modal-content">
+                        <h3>📚 Guide des Commandes Linux</h3>
+                        <div class="help-commands">
+                            <div class="help-category">
+                                <h4>📁 Navigation & Fichiers</h4>
+                                <ul>
+                                    <li><code>ls</code> - Lister le contenu du répertoire</li>
+                                    <li><code>cd</code> - Changer de répertoire</li>
+                                    <li><code>pwd</code> - Afficher le répertoire actuel</li>
+                                    <li><code>mkdir</code> - Créer un répertoire</li>
+                                    <li><code>rm</code> - Supprimer des fichiers</li>
+                                    <li><code>cp</code> - Copier des fichiers</li>
+                                    <li><code>mv</code> - Déplacer/renommer des fichiers</li>
+                                </ul>
+                            </div>
+
+                            <div class="help-category">
+                                <h4>📖 Lecture & Recherche</h4>
+                                <ul>
+                                    <li><code>cat</code> - Afficher le contenu d'un fichier</li>
+                                    <li><code>less</code> - Afficher un fichier page par page</li>
+                                    <li><code>head</code> - Afficher le début d'un fichier</li>
+                                    <li><code>tail</code> - Afficher la fin d'un fichier</li>
+                                    <li><code>grep</code> - Rechercher du texte</li>
+                                    <li><code>find</code> - Rechercher des fichiers</li>
+                                </ul>
+                            </div>
+
+                            <div class="help-category">
+                                <h4>🔐 Permissions & Processus</h4>
+                                <ul>
+                                    <li><code>chmod</code> - Changer les permissions</li>
+                                    <li><code>chown</code> - Changer le propriétaire</li>
+                                    <li><code>ps</code> - Lister les processus</li>
+                                    <li><code>top</code> - Moniteur de processus</li>
+                                    <li><code>kill</code> - Terminer un processus</li>
+                                </ul>
+                            </div>
+
+                            <div class="help-category">
+                                <h4>📦 Archives & Compression</h4>
+                                <ul>
+                                    <li><code>tar</code> - Créer/extraire des archives</li>
+                                    <li><code>gzip</code> - Compresser des fichiers</li>
+                                    <li><code>zip</code> - Créer des archives ZIP</li>
+                                    <li><code>unzip</code> - Extraire des archives ZIP</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <button class="modal-close-btn" id="help-modal-close">✕ Fermer</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Cours Systèmes et Scripts - Kaddouri Oussama</p>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scroll-to-top" aria-label="Scroll to top">
+        <span class="scroll-icon">↑</span>
+    </button>
+
+    <!-- Modal pour les explications détaillées -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal-container">
+            <div class="modal-header">
+                <h2 class="modal-title" id="modal-title">Explication détaillée</h2>
+                <button class="modal-close" id="modal-close" aria-label="Fermer">
+                    <span class="close-icon">×</span>
+                </button>
+            </div>
+            <div class="modal-content" id="modal-content">
+                <!-- Le contenu sera chargé dynamiquement -->
+            </div>
+            <div class="modal-footer">
+                <button class="modal-btn modal-btn-secondary" id="modal-prev">Précédent</button>
+                <button class="modal-btn modal-btn-primary" id="modal-next">Suivant</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/animations.js"></script>
+</body>
+</html>
